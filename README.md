@@ -1,4 +1,4 @@
 # acappella-contest-info
 
-A cappella Spirits（アカスピ）歴代全国決勝大会の記録サイトです。
+日本のアカペラ大会（アカスピ／ハモネプ／KAJa!／JAM／ハルモネア／AGS）の歴代記録サイトです。
 GitHub Pagesで公開します（Settings → Pages → main ブランチ / root）。

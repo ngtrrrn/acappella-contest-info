@@ -24,10 +24,15 @@ footer{max-width:1400px;margin:0 auto;padding:16px;font-size:12px;color:#888}
 img{max-width:100%;height:auto}
 .bigbtn{display:block;position:relative;overflow:hidden;background:#7a1f1f;color:#fff;text-decoration:none;font-size:19px;font-weight:bold;padding:20px 16px;border-radius:10px;margin:12px 0;text-align:center;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
 .bigbtn small{display:block;font-size:13px;font-weight:normal;opacity:.9;margin-top:6px}
-.bigbtn::after{content:attr(data-icon);position:absolute;right:10px;top:50%;transform:translateY(-50%) rotate(-8deg);font-size:96px;font-weight:bold;line-height:1;color:#fff;opacity:.10;pointer-events:none;transition:opacity .25s ease,transform .25s ease}
 .bigbtn:hover{background:#932626;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.bigbtn:hover::after{opacity:.30;transform:translateY(-50%) rotate(0deg) scale(1.10)}
-.ybtn{display:inline-block;background:#7a1f1f;color:#fff;text-decoration:none;font-size:16px;font-weight:bold;padding:14px 10px;border-radius:10px;margin:5px 3px;min-width:104px;text-align:center}
+.ybtn{display:inline-block;background:#7a1f1f;color:#fff;text-decoration:none;font-size:16px;font-weight:bold;padding:14px 10px;border-radius:10px;margin:5px 3px;min-width:104px;text-align:center;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.ybtn:hover{background:#932626;transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.bbimg{position:absolute;right:10px;top:50%;transform:translateY(-50%);height:132%;max-width:46%;object-fit:contain;opacity:.16;pointer-events:none;z-index:0;transition:opacity .25s ease,transform .25s ease}
+.bigbtn:hover .bbimg{opacity:.40;transform:translateY(-50%) scale(1.06)}
+.bbimg.inv{filter:brightness(0) invert(1)}
+.bbimg.round{border-radius:50%}
+.bbimg.blend{mix-blend-mode:screen}
+.btx{position:relative;z-index:1}
 details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px}
 summary{cursor:pointer;font-size:14px;color:#7a1f1f;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
@@ -46,12 +51,12 @@ footer{padding:12px 8px}
 <p>日本のアカペラ大会の歴代記録をまとめた非公式ファンアーカイブです。確認できた情報のみを掲載し、未確認の項目はその旨を明記しています。グループ名をクリックすると各グループのページへ移動します（<a href="groups/index.html" style="color:#fff">グループ一覧</a>）。</p></header>
 <main>
 <h2>大会ごと</h2>
-<a class="bigbtn" data-icon="ハ" href="hamonepu.html">ハモネプ<small>全国ハモネプリーグ 第1回〜第31回</small></a>
-<a class="bigbtn" data-icon="K" href="kaja.html">KAJa!（関西アカペラジャンボリー）<small>第1回〜第22回の出演バンド</small></a>
-<a class="bigbtn" data-icon="J" href="jam.html">JAM（Japan A cappella Movement）<small>第1回〜第27回・Best Of JAMの記録</small></a>
-<a class="bigbtn" data-icon="S" href="acaspi.html">A cappella Spirits（アカスピ）<small>第1回〜第15回 全国決勝大会の記録</small></a>
-<a class="bigbtn" data-icon="H" href="harmonaire.html">ハルモネア -Harmonaire-<small>第1回〜第3回</small></a>
-<a class="bigbtn" data-icon="G" href="ags.html">AGS（Acappella Grand Slam）<small>第1回〜</small></a>
+<a class="bigbtn" href="hamonepu.html"><img class="bbimg inv" src="https://www.fujitv.co.jp/hamonep/img/logo-black.png" alt="" loading="lazy"><span class="btx">ハモネプ<small>全国ハモネプリーグ 第1回〜第31回</small></span></a>
+<a class="bigbtn" href="kaja.html"><img class="bbimg round" src="https://pbs.twimg.com/profile_images/2110172054486155265/WocsZcDg.jpg" alt="" loading="lazy"><span class="btx">KAJa!（関西アカペラジャンボリー）<small>第1回〜第22回の出演バンド</small></span></a>
+<a class="bigbtn" href="jam.html"><img class="bbimg" src="https://jam-acappella.org/wp/wp-content/themes/jam/img/logo.png" alt="" loading="lazy"><span class="btx">JAM（Japan A cappella Movement）<small>第1回〜第27回・Best Of JAMの記録</small></span></a>
+<a class="bigbtn" href="acaspi.html"><img class="bbimg blend" src="https://yt3.googleusercontent.com/ytc/AIdro_kaA2A4yoMCz0-00TYgeNZQOBqZhYn0Lxw4ks5g_GxS=s900-c-k-c0x00ffffff-no-rj" alt="" loading="lazy"><span class="btx">A cappella Spirits（アカスピ）<small>第1回〜第15回 全国決勝大会の記録</small></span></a>
+<a class="bigbtn" href="harmonaire.html"><img class="bbimg" src="https://web.archive.org/web/20241121141335im_/https://harmonaire.com/image/logo/white/logotype.png" alt="" loading="lazy"><span class="btx">ハルモネア -Harmonaire-<small>第1回〜第3回</small></span></a>
+<a class="bigbtn" href="ags.html"><img class="bbimg" src="https://acappella-gs.com/images/logo-large.png" alt="" loading="lazy"><span class="btx">AGS（Acappella Grand Slam）<small>第1回〜</small></span></a>
 <h2>年度ごと</h2>
 <p>
 <a class="ybtn" href="years/2026.html">2026年度</a>

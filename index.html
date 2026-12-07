@@ -33,10 +33,17 @@ img{max-width:100%;height:auto}
 .bbimg.round{border-radius:50%}
 .bbimg.blend{mix-blend-mode:screen}
 .btx{position:relative;z-index:1}
+.fingrid{display:grid;grid-template-columns:repeat(var(--cols,6),1fr);gap:1px;background:#ddd;border:1px solid #ddd;margin:6px 0}
+.fincell{background:#fff;padding:5px 8px;font-size:14px;overflow-wrap:break-word}
 details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px}
 summary{cursor:pointer;font-size:14px;color:#7a1f1f;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
+@media (max-width:1000px){
+.fingrid{grid-template-columns:repeat(3,1fr)}
+}
 @media (max-width:640px){
+.fingrid{grid-template-columns:repeat(2,1fr)}
+.fincell{font-size:13px;padding:5px 7px}
 header{padding:12px}
 header h1{font-size:18px}
 header p{font-size:12px;margin-top:4px}
@@ -51,7 +58,7 @@ footer{padding:12px 8px}
 <p>日本のアカペラ大会の歴代記録をまとめた非公式ファンアーカイブです。確認できた情報のみを掲載し、未確認の項目はその旨を明記しています。グループ名をクリックすると各グループのページへ移動します（<a href="groups/index.html" style="color:#fff">グループ一覧</a>）。</p></header>
 <main>
 <h2>大会ごと</h2>
-<a class="bigbtn" href="hamonepu.html"><img class="bbimg inv" src="https://www.fujitv.co.jp/hamonep/img/logo-black.png" alt="" loading="lazy"><span class="btx">ハモネプ<small>全国ハモネプリーグ 第1回〜第31回</small></span></a>
+<a class="bigbtn" href="hamonepu.html"><img class="bbimg blend" src="https://pbs.twimg.com/profile_images/1569583492480258049/KuRjcS6X.jpg" alt="" loading="lazy"><span class="btx">ハモネプ<small>全国ハモネプリーグ 第1回〜第31回</small></span></a>
 <a class="bigbtn" href="kaja.html"><img class="bbimg round" src="https://pbs.twimg.com/profile_images/2110172054486155265/WocsZcDg.jpg" alt="" loading="lazy"><span class="btx">KAJa!（関西アカペラジャンボリー）<small>第1回〜第22回の出演バンド</small></span></a>
 <a class="bigbtn" href="jam.html"><img class="bbimg" src="https://jam-acappella.org/wp/wp-content/themes/jam/img/logo.png" alt="" loading="lazy"><span class="btx">JAM（Japan A cappella Movement）<small>第1回〜第27回・Best Of JAMの記録</small></span></a>
 <a class="bigbtn" href="acaspi.html"><img class="bbimg blend" src="https://yt3.googleusercontent.com/ytc/AIdro_kaA2A4yoMCz0-00TYgeNZQOBqZhYn0Lxw4ks5g_GxS=s900-c-k-c0x00ffffff-no-rj" alt="" loading="lazy"><span class="btx">A cappella Spirits（アカスピ）<small>第1回〜第15回 全国決勝大会の記録</small></span></a>

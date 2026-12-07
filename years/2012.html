@@ -42,6 +42,14 @@ img{max-width:100%;height:auto}
 details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px}
 summary{cursor:pointer;font-size:14px;color:#7a1f1f;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
+.ed{background:#fff;border:1px solid #e0cdcd;border-radius:10px;padding:14px 16px;margin:20px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.ed>h2,.ed>h3{margin:-14px -16px 12px;padding:9px 14px;background:#7a1f1f;color:#fff;border-radius:9px 9px 0 0;font-size:17px;border-left:none}
+.ed>h2 a{color:#ffd9d9}
+.ed>h3{font-size:16px}
+.ed h3:not(:first-child){color:#7a1f1f}
+.tblabel{font-size:13px;font-weight:bold;color:#7a1f1f;border-bottom:2px solid #ecdcdc;padding-bottom:3px;margin:14px 0 6px}
+.ed .tblabel:first-of-type{margin-top:2px}
+.ed details{background:#fdfafa}
 @media (max-width:1000px){
 .fingrid{grid-template-columns:repeat(3,1fr)}
 }
@@ -53,6 +61,8 @@ header h1{font-size:18px}
 header p{font-size:12px;margin-top:4px}
 main{padding:12px 8px}
 h2{font-size:16px;margin-top:24px}
+.ed{padding:10px;border-radius:8px;margin:14px 0}
+.ed>h2,.ed>h3{margin:-10px -10px 10px;padding:8px 10px;font-size:15px;border-radius:7px 7px 0 0}
 table{font-size:12px}
 th,td{padding:3px 5px}
 footer{padding:12px 8px}
@@ -61,27 +71,27 @@ footer{padding:12px 8px}
 <header><h1>2012年度 アカペラ大会結果まとめ</h1>
 <p><a href="../index.html" style="color:#fff">← 全体トップへ戻る</a></p></header>
 <main>
-<h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
+<section class="ed"><h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第1回 全国決勝大会</h3>
 <p class="kv">2013年2月26日 渋谷O-EAST</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/voice.html">VOICE</a></span></p>
-<p class="kv">出場グループ</p><div class="fingrid" style="--cols:5"><div class="fincell"><a href="../groups/cancell.html">CANCELL</a><br><span class="aff">（小樽商科大 AIRS）</span></div><div class="fincell"><a href="../groups/voice.html">VOICE</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/speedy-wonder.html">Speedy Wonder</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div><div class="fincell"><a href="../groups/phrase.html">Phrase</a><br><span class="aff">（インカレ（広島））</span></div><div class="fincell"><a href="../groups/j3.html">J3</a><br><span class="aff">（早稲田大 SCS）</span></div></div>
-<h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">出場グループ</p><div class="fingrid" style="--cols:5"><div class="fincell"><a href="../groups/cancell.html">CANCELL</a><br><span class="aff">（小樽商科大 AIRS）</span></div><div class="fincell"><a href="../groups/voice.html">VOICE</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/speedy-wonder.html">Speedy Wonder</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div><div class="fincell"><a href="../groups/phrase.html">Phrase</a><br><span class="aff">（インカレ（広島））</span></div><div class="fincell"><a href="../groups/j3.html">J3</a><br><span class="aff">（早稲田大 SCS）</span></div></div></section>
+<section class="ed"><h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第16回（スターリーグ2）</h3>
 <p class="kv">放送日：2012-11-20</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/xd1624d62ad.html">オヤジ☆ズム</a></span></p>
-<p class="kv">決勝ステージ進出組</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/xd1624d62ad.html">オヤジ☆ズム</a></div></div>
-<h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">決勝ステージ進出組</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/xd1624d62ad.html">オヤジ☆ズム</a></div></div></section>
+<section class="ed"><h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第14回（JAM2012）</h3>
 <p class="kv">2012-11-17 イクスピアリ</p>
-<p class="kv">本選出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x143e0b8c0c.html">6-senSE</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/blast.html">Blast!</a><br><span class="aff">（同志社大 One Voices）</span></div><div class="fincell"><a href="../groups/xd95be2d0bf.html">boy&#x27;s vanguard</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xca71a433d0.html">Check✩Mate!</a><br><span class="aff">（早稲田大 Choco Crunch）</span></div><div class="fincell"><a href="../groups/x477c207041.html">Empatia</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x708465f10a.html">Euphorics</a></div><div class="fincell"><a href="../groups/xa2aeffd8ee.html">four*tune</a><br><span class="aff">（慶應義塾大 WALKMEN）</span></div><div class="fincell"><a href="../groups/xcce4ee5ddc.html">Sea Dats</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/x1300a4d019.html">stilla</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xa9ba005dbb.html">Parfai</a><br><span class="aff">（筑波大 Doo-Wop）</span></div><div class="fincell"><a href="../groups/xf4eeaecea3.html">ひよこサブレ</a><br><span class="aff">（東京大 LaVoce）</span></div><div class="fincell"><a href="../groups/xc49b20d9eb.html">響</a><br><span class="aff">（筑波大 Doo-Wop）</span></div></div>
-<h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">本選出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x143e0b8c0c.html">6-senSE</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/blast.html">Blast!</a><br><span class="aff">（同志社大 One Voices）</span></div><div class="fincell"><a href="../groups/xd95be2d0bf.html">boy&#x27;s vanguard</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xca71a433d0.html">Check✩Mate!</a><br><span class="aff">（早稲田大 Choco Crunch）</span></div><div class="fincell"><a href="../groups/x477c207041.html">Empatia</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x708465f10a.html">Euphorics</a></div><div class="fincell"><a href="../groups/xa2aeffd8ee.html">four*tune</a><br><span class="aff">（慶應義塾大 WALKMEN）</span></div><div class="fincell"><a href="../groups/xcce4ee5ddc.html">Sea Dats</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/x1300a4d019.html">stilla</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xa9ba005dbb.html">Parfai</a><br><span class="aff">（筑波大 Doo-Wop）</span></div><div class="fincell"><a href="../groups/xf4eeaecea3.html">ひよこサブレ</a><br><span class="aff">（東京大 LaVoce）</span></div><div class="fincell"><a href="../groups/xc49b20d9eb.html">響</a><br><span class="aff">（筑波大 Doo-Wop）</span></div></div></section>
+<section class="ed"><h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第15回（スターリーグ）</h3>
 <p class="kv">放送日：2012-06-12</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/x60d4a1ba3e.html">出動!アカペラーZ</a></span></p>
-<p class="kv">決勝ステージ進出組</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/x60d4a1ba3e.html">出動!アカペラーZ</a></div></div>
-<h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">決勝ステージ進出組</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/x60d4a1ba3e.html">出動!アカペラーZ</a></div></div></section>
+<section class="ed"><h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第15回</h3>
 <p class="kv">2012-05-19 梅小路公園</p>
-<p class="kv">出演バンド</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x9f4f5f392e.html">I♥$ず</a></div><div class="fincell"><a href="../groups/xe3b100cce4.html">彩</a></div><div class="fincell"><a href="../groups/x617a974344.html">Grazioso</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xcce4ee5ddc.html">Sea Dats</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/xc023ee28e6.html">SIGNAL</a><br><span class="aff">（立命館大 Song-genics）</span></div><div class="fincell"><a href="../groups/x143e0b8c0c.html">6-senSE</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/xf234875a02.html">鐘月</a></div><div class="fincell"><a href="../groups/x1300a4d019.html">stilla</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x46b5a6419c.html">Pretz</a></div><div class="fincell"><a href="../groups/xf0523bf35f.html">BOSS</a></div><div class="fincell"><a href="../groups/x1329a9ed3d.html">macle</a></div><div class="fincell"><a href="../groups/x5d154cdea2.html">Moscow Mule</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/xa7de499e2f.html">Sugar Style Spirit</a></div><div class="fincell"><a href="../groups/x3c788f07bb.html">Smooth Ace</a></div></div>
+<p class="tblabel">出演バンド</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x9f4f5f392e.html">I♥$ず</a></div><div class="fincell"><a href="../groups/xe3b100cce4.html">彩</a></div><div class="fincell"><a href="../groups/x617a974344.html">Grazioso</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xcce4ee5ddc.html">Sea Dats</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/xc023ee28e6.html">SIGNAL</a><br><span class="aff">（立命館大 Song-genics）</span></div><div class="fincell"><a href="../groups/x143e0b8c0c.html">6-senSE</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/xf234875a02.html">鐘月</a></div><div class="fincell"><a href="../groups/x1300a4d019.html">stilla</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x46b5a6419c.html">Pretz</a></div><div class="fincell"><a href="../groups/xf0523bf35f.html">BOSS</a></div><div class="fincell"><a href="../groups/x1329a9ed3d.html">macle</a></div><div class="fincell"><a href="../groups/x5d154cdea2.html">Moscow Mule</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/xa7de499e2f.html">Sugar Style Spirit</a></div><div class="fincell"><a href="../groups/x3c788f07bb.html">Smooth Ace</a></div></div></section>
 </main><footer><p><a href="../about.html">このサイトについて</a> ／ <a href="../privacy.html">プライバシーポリシー</a> ／ <a href="../contact.html">お問い合わせ</a></p></footer></body></html>

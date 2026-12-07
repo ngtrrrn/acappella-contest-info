@@ -42,6 +42,14 @@ img{max-width:100%;height:auto}
 details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px}
 summary{cursor:pointer;font-size:14px;color:#7a1f1f;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
+.ed{background:#fff;border:1px solid #e0cdcd;border-radius:10px;padding:14px 16px;margin:20px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.ed>h2,.ed>h3{margin:-14px -16px 12px;padding:9px 14px;background:#7a1f1f;color:#fff;border-radius:9px 9px 0 0;font-size:17px;border-left:none}
+.ed>h2 a{color:#ffd9d9}
+.ed>h3{font-size:16px}
+.ed h3:not(:first-child){color:#7a1f1f}
+.tblabel{font-size:13px;font-weight:bold;color:#7a1f1f;border-bottom:2px solid #ecdcdc;padding-bottom:3px;margin:14px 0 6px}
+.ed .tblabel:first-of-type{margin-top:2px}
+.ed details{background:#fdfafa}
 @media (max-width:1000px){
 .fingrid{grid-template-columns:repeat(3,1fr)}
 }
@@ -53,6 +61,8 @@ header h1{font-size:18px}
 header p{font-size:12px;margin-top:4px}
 main{padding:12px 8px}
 h2{font-size:16px;margin-top:24px}
+.ed{padding:10px;border-radius:8px;margin:14px 0}
+.ed>h2,.ed>h3{margin:-10px -10px 10px;padding:8px 10px;font-size:15px;border-radius:7px 7px 0 0}
 table{font-size:12px}
 th,td{padding:3px 5px}
 footer{padding:12px 8px}
@@ -61,19 +71,19 @@ footer{padding:12px 8px}
 <header><h1>2020年度 アカペラ大会結果まとめ</h1>
 <p><a href="../index.html" style="color:#fff">← 全体トップへ戻る</a></p></header>
 <main>
-<h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
+<section class="ed"><h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第9回 全国決勝大会</h3>
 <p class="kv">2021年3月12日 川崎CLUB CITTA&#x27;</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/oh-bison.html">Oh!$BISON</a></span></p>
-<p class="kv">出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/sound-of-panic.html">Sound Of Pan!c</a><br><span class="aff">（室蘭工業大 Glee Ground）</span></div><div class="fincell"><a href="../groups/amagasa.html">あまがさ</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/bukku-jp.html">舞蹴.jp</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/xanadu.html">Xanadu</a></div><div class="fincell"><a href="../groups/sumile.html">SuMiLe</a><br><span class="aff">（関西学院大 Crescent Party）</span></div><div class="fincell"><a href="../groups/spade.html">SPADE</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/oh-bison.html">Oh!$BISON</a><br><span class="aff">（九州大 HarmoQ）</span></div><div class="fincell"><a href="../groups/superior.html">Superior</a><br><span class="aff">（明治大 SoundArts）</span></div><div class="fincell"><a href="../groups/kesshuji-killers.html">傑十字キラーズ</a><br><span class="aff">（東京外国語大 LINES）</span></div><div class="fincell"><a href="../groups/tonari.html">隣</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/vanana.html">VaNaNa!!</a><br><span class="aff">（同志社大 One Voices）</span></div><div class="fincell"><a href="../groups/suttoko-samurai.html">スットコ侍。</a><br><span class="aff">（立命館大 Song-genics）</span></div><div class="fincell"><a href="../groups/soma-trope.html">ソーマトロープ</a></div><div class="fincell"><a href="../groups/otetemari.html">音てまり</a><br><span class="aff">（立命館大 Song-genics）</span></div><div class="fincell"><a href="../groups/gonna-be.html">gonna be...</a><br><span class="aff">（東京大 LaVoce）</span></div></div>
-<h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/sound-of-panic.html">Sound Of Pan!c</a><br><span class="aff">（室蘭工業大 Glee Ground）</span></div><div class="fincell"><a href="../groups/amagasa.html">あまがさ</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/bukku-jp.html">舞蹴.jp</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/xanadu.html">Xanadu</a></div><div class="fincell"><a href="../groups/sumile.html">SuMiLe</a><br><span class="aff">（関西学院大 Crescent Party）</span></div><div class="fincell"><a href="../groups/spade.html">SPADE</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/oh-bison.html">Oh!$BISON</a><br><span class="aff">（九州大 HarmoQ）</span></div><div class="fincell"><a href="../groups/superior.html">Superior</a><br><span class="aff">（明治大 SoundArts）</span></div><div class="fincell"><a href="../groups/kesshuji-killers.html">傑十字キラーズ</a><br><span class="aff">（東京外国語大 LINES）</span></div><div class="fincell"><a href="../groups/tonari.html">隣</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/vanana.html">VaNaNa!!</a><br><span class="aff">（同志社大 One Voices）</span></div><div class="fincell"><a href="../groups/suttoko-samurai.html">スットコ侍。</a><br><span class="aff">（立命館大 Song-genics）</span></div><div class="fincell"><a href="../groups/soma-trope.html">ソーマトロープ</a></div><div class="fincell"><a href="../groups/otetemari.html">音てまり</a><br><span class="aff">（立命館大 Song-genics）</span></div><div class="fincell"><a href="../groups/gonna-be.html">gonna be...</a><br><span class="aff">（東京大 LaVoce）</span></div></div></section>
+<section class="ed"><h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第23回（大学日本一決定戦）</h3>
 <p class="kv">放送日：2021-02-27</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/amagasa.html">あまがさ</a></span></p>
-<p class="kv">決勝ステージ進出組</p><div class="fingrid" style="--cols:5"><div class="fincell"><a href="../groups/amagasa.html">あまがさ</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/x209d4a8715.html">シックスノックス</a><br><span class="aff">（上智大 L&#x27;arbre de harmonie）</span></div><div class="fincell"><a href="../groups/x8fd75d660b.html">エイトロー</a><br><span class="aff">（国際基督教大）</span></div><div class="fincell"><a href="../groups/x9bddb47e69.html">ツキミソウ</a><br><span class="aff">（慶應義塾大）</span></div><div class="fincell"><a href="../groups/x30a28adc23.html">リメリック</a><br><span class="aff">（東京大 LaVoce）</span></div></div>
-<h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">決勝ステージ進出組</p><div class="fingrid" style="--cols:5"><div class="fincell"><a href="../groups/amagasa.html">あまがさ</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/x209d4a8715.html">シックスノックス</a><br><span class="aff">（上智大 L&#x27;arbre de harmonie）</span></div><div class="fincell"><a href="../groups/x8fd75d660b.html">エイトロー</a><br><span class="aff">（国際基督教大）</span></div><div class="fincell"><a href="../groups/x9bddb47e69.html">ツキミソウ</a><br><span class="aff">（慶應義塾大）</span></div><div class="fincell"><a href="../groups/x30a28adc23.html">リメリック</a><br><span class="aff">（東京大 LaVoce）</span></div></div></section>
+<section class="ed"><h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第22回（）</h3>
 <p class="kv">放送日：2020-07-04</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/x3b347e6bb9.html">ザ・コンティニューズ</a></span></p>
-<p class="kv">決勝ステージ進出組</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x3b347e6bb9.html">ザ・コンティニューズ</a></div><div class="fincell"><a href="../groups/xfd50ce02dc.html">桶川ルマンド</a></div><div class="fincell"><a href="../groups/xa83fa00c04.html">雅伽藍堂ベイビー</a></div><div class="fincell"><a href="../groups/sinfonia.html">シンフォニア</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/bukku-jp.html">まいける.jp</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/x0cb3394a9f.html">まんぷく</a></div></div>
+<p class="tblabel">決勝ステージ進出組</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x3b347e6bb9.html">ザ・コンティニューズ</a></div><div class="fincell"><a href="../groups/xfd50ce02dc.html">桶川ルマンド</a></div><div class="fincell"><a href="../groups/xa83fa00c04.html">雅伽藍堂ベイビー</a></div><div class="fincell"><a href="../groups/sinfonia.html">シンフォニア</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/bukku-jp.html">まいける.jp</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/x0cb3394a9f.html">まんぷく</a></div></div></section>
 </main><footer><p><a href="../about.html">このサイトについて</a> ／ <a href="../privacy.html">プライバシーポリシー</a> ／ <a href="../contact.html">お問い合わせ</a></p></footer></body></html>

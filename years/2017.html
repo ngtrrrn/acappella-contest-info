@@ -42,6 +42,14 @@ img{max-width:100%;height:auto}
 details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px}
 summary{cursor:pointer;font-size:14px;color:#7a1f1f;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
+.ed{background:#fff;border:1px solid #e0cdcd;border-radius:10px;padding:14px 16px;margin:20px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.ed>h2,.ed>h3{margin:-14px -16px 12px;padding:9px 14px;background:#7a1f1f;color:#fff;border-radius:9px 9px 0 0;font-size:17px;border-left:none}
+.ed>h2 a{color:#ffd9d9}
+.ed>h3{font-size:16px}
+.ed h3:not(:first-child){color:#7a1f1f}
+.tblabel{font-size:13px;font-weight:bold;color:#7a1f1f;border-bottom:2px solid #ecdcdc;padding-bottom:3px;margin:14px 0 6px}
+.ed .tblabel:first-of-type{margin-top:2px}
+.ed details{background:#fdfafa}
 @media (max-width:1000px){
 .fingrid{grid-template-columns:repeat(3,1fr)}
 }
@@ -53,6 +61,8 @@ header h1{font-size:18px}
 header p{font-size:12px;margin-top:4px}
 main{padding:12px 8px}
 h2{font-size:16px;margin-top:24px}
+.ed{padding:10px;border-radius:8px;margin:14px 0}
+.ed>h2,.ed>h3{margin:-10px -10px 10px;padding:8px 10px;font-size:15px;border-radius:7px 7px 0 0}
 table{font-size:12px}
 th,td{padding:3px 5px}
 footer{padding:12px 8px}
@@ -61,34 +71,34 @@ footer{padding:12px 8px}
 <header><h1>2017年度 アカペラ大会結果まとめ</h1>
 <p><a href="../index.html" style="color:#fff">← 全体トップへ戻る</a></p></header>
 <main>
-<h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
+<section class="ed"><h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第6回 全国決勝大会</h3>
 <p class="kv">2018年3月2日 川崎CLUB CITTA&#x27;</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/elephant-zoo-sound.html">Elephant zoo Sound</a></span></p>
-<p class="kv">出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/elephant-zoo-sound.html">Elephant zoo Sound</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/mongolian-ieyasu.html">モンゴリアン家康</a><br><span class="aff">（東北大 del mundo）</span></div><div class="fincell"><a href="../groups/gekidan-mogura.html">劇団モグラノウタタネ</a><br><span class="aff">（愛知教育大 Premier）</span></div><div class="fincell"><a href="../groups/miyabi.html">雅</a><br><span class="aff">（立命館大 Clef）</span></div><div class="fincell"><a href="../groups/liptone.html">Liptone</a><br><span class="aff">（広島修道大 混声合唱団）</span></div><div class="fincell"><a href="../groups/stella.html">stella</a><br><span class="aff">（熊本大 Higo-Pella）</span></div><div class="fincell"><a href="../groups/tanamikokoshi.html">たなみここし</a><br><span class="aff">（早稲田大 Choco Crunch）</span></div><div class="fincell"><a href="../groups/bloody-mary.html">Bloody Mary</a><br><span class="aff">（東京大 LaVoce）</span></div><div class="fincell"><a href="../groups/chemicaltet.html">ケミカルテット</a><br><span class="aff">（駒澤大 鳴声刺心）</span></div><div class="fincell"><a href="../groups/diva.html">DIVA!!</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/hi-dryde.html">Hi-DRYDE</a><br><span class="aff">（社会人（無所属））</span></div><div class="fincell"><a href="../groups/alpha-male-summit.html">Alpha Male Summit</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/ami.html">網</a></div><div class="fincell"><a href="../groups/nankou-wo-nuru.html">軟膏を塗る</a></div></div>
-<h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/elephant-zoo-sound.html">Elephant zoo Sound</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/mongolian-ieyasu.html">モンゴリアン家康</a><br><span class="aff">（東北大 del mundo）</span></div><div class="fincell"><a href="../groups/gekidan-mogura.html">劇団モグラノウタタネ</a><br><span class="aff">（愛知教育大 Premier）</span></div><div class="fincell"><a href="../groups/miyabi.html">雅</a><br><span class="aff">（立命館大 Clef）</span></div><div class="fincell"><a href="../groups/liptone.html">Liptone</a><br><span class="aff">（広島修道大 混声合唱団）</span></div><div class="fincell"><a href="../groups/stella.html">stella</a><br><span class="aff">（熊本大 Higo-Pella）</span></div><div class="fincell"><a href="../groups/tanamikokoshi.html">たなみここし</a><br><span class="aff">（早稲田大 Choco Crunch）</span></div><div class="fincell"><a href="../groups/bloody-mary.html">Bloody Mary</a><br><span class="aff">（東京大 LaVoce）</span></div><div class="fincell"><a href="../groups/chemicaltet.html">ケミカルテット</a><br><span class="aff">（駒澤大 鳴声刺心）</span></div><div class="fincell"><a href="../groups/diva.html">DIVA!!</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/hi-dryde.html">Hi-DRYDE</a><br><span class="aff">（社会人（無所属））</span></div><div class="fincell"><a href="../groups/alpha-male-summit.html">Alpha Male Summit</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/ami.html">網</a></div><div class="fincell"><a href="../groups/nankou-wo-nuru.html">軟膏を塗る</a></div></div></section>
+<section class="ed"><h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第19回（JAM2017）</h3>
 <p class="kv">2017-11-12 ラゾーナ川崎プラザ ルーファ広場</p>
 <p class="kv">Best Of JAM：<span class="winner"><a href="../groups/x99fd3aa38a.html">Shogo Free</a></span></p>
-<p class="kv">本選出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/xe18146c2d8.html">あべちゃんず</a><br><span class="aff">（昭和大 LongFlags）</span></div><div class="fincell"><a href="../groups/chemicaltet.html">ケミカルテット</a><br><span class="aff">（駒澤大 鳴声刺心）</span></div><div class="fincell"><a href="../groups/xd6dcf30bc2.html">五右衛門</a><br><span class="aff">（大阪府立大 ONE BEENS）</span></div><div class="fincell"><a href="../groups/x861476437f.html">真骨頂</a><br><span class="aff">（同志社大 OneVoices）</span></div><div class="fincell"><a href="../groups/miyabi.html">雅</a><br><span class="aff">（立命館大 Clef）</span></div><div class="fincell"><a href="../groups/diva.html">DIVA!!</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/xe80ae93ca3.html">GAP</a></div><div class="fincell"><a href="../groups/x48643de4e7.html">perhaps</a></div><div class="fincell"><a href="../groups/x99fd3aa38a.html">Shogo Free</a></div><div class="fincell"><a href="../groups/x06fb22f963.html">W-Cassiopeia</a></div></div>
-<h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">本選出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/xe18146c2d8.html">あべちゃんず</a><br><span class="aff">（昭和大 LongFlags）</span></div><div class="fincell"><a href="../groups/chemicaltet.html">ケミカルテット</a><br><span class="aff">（駒澤大 鳴声刺心）</span></div><div class="fincell"><a href="../groups/xd6dcf30bc2.html">五右衛門</a><br><span class="aff">（大阪府立大 ONE BEENS）</span></div><div class="fincell"><a href="../groups/x861476437f.html">真骨頂</a><br><span class="aff">（同志社大 OneVoices）</span></div><div class="fincell"><a href="../groups/miyabi.html">雅</a><br><span class="aff">（立命館大 Clef）</span></div><div class="fincell"><a href="../groups/diva.html">DIVA!!</a><br><span class="aff">（明治大 Sound Arts）</span></div><div class="fincell"><a href="../groups/xe80ae93ca3.html">GAP</a></div><div class="fincell"><a href="../groups/x48643de4e7.html">perhaps</a></div><div class="fincell"><a href="../groups/x99fd3aa38a.html">Shogo Free</a></div><div class="fincell"><a href="../groups/x06fb22f963.html">W-Cassiopeia</a></div></div></section>
+<section class="ed"><h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第19回（JAM2017・ゲスト）</h3>
 <p class="kv">2017-11-12 ラゾーナ川崎プラザ ルーファ広場</p>
-<p class="kv">ゲスト出演</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/rei-chorls.html">霊チョールズ</a><br><span class="aff">（大阪大 inspiritual voices）</span></div></div>
-<h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">ゲスト出演</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/rei-chorls.html">霊チョールズ</a><br><span class="aff">（大阪大 inspiritual voices）</span></div></div></section>
+<section class="ed"><h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第20回</h3>
 <p class="kv">2017-04-29 てんしば</p>
-<p class="kv">出演バンド</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/xa539683ecd.html">西陣</a></div><div class="fincell"><a href="../groups/x060551faad.html">綾鷹</a></div><div class="fincell"><a href="../groups/chemicaltet.html">ケミカルテット</a><br><span class="aff">（駒澤大 鳴声刺心）</span></div><div class="fincell"><a href="../groups/x0157369992.html">PAVÔNE</a></div><div class="fincell"><a href="../groups/xe80ae93ca3.html">GAP</a></div><div class="fincell"><a href="../groups/x489c169dbe.html">Scarlet</a></div><div class="fincell"><a href="../groups/xedb7c3877f.html">羅生門</a></div><div class="fincell"><a href="../groups/x11c38de9c9.html">Avant</a></div><div class="fincell"><a href="../groups/emerald-mountain.html">Emerald Mountain</a><br><span class="aff">（社会人）</span></div><div class="fincell"><a href="../groups/xd71344fdc3.html">Million Dollar</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/x1ebfabec87.html">Evans&#x27; blue</a></div><div class="fincell"><a href="../groups/xead7038498.html">Vaudeville</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div></div>
-<h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">出演バンド</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/xa539683ecd.html">西陣</a></div><div class="fincell"><a href="../groups/x060551faad.html">綾鷹</a></div><div class="fincell"><a href="../groups/chemicaltet.html">ケミカルテット</a><br><span class="aff">（駒澤大 鳴声刺心）</span></div><div class="fincell"><a href="../groups/x0157369992.html">PAVÔNE</a></div><div class="fincell"><a href="../groups/xe80ae93ca3.html">GAP</a></div><div class="fincell"><a href="../groups/x489c169dbe.html">Scarlet</a></div><div class="fincell"><a href="../groups/xedb7c3877f.html">羅生門</a></div><div class="fincell"><a href="../groups/x11c38de9c9.html">Avant</a></div><div class="fincell"><a href="../groups/emerald-mountain.html">Emerald Mountain</a><br><span class="aff">（社会人）</span></div><div class="fincell"><a href="../groups/xd71344fdc3.html">Million Dollar</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/x1ebfabec87.html">Evans&#x27; blue</a></div><div class="fincell"><a href="../groups/xead7038498.html">Vaudeville</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div></div></section>
+<section class="ed"><h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第20回（ゲスト）</h3>
 <p class="kv"></p>
-<p class="kv">ゲスト</p><div class="fingrid" style="--cols:2"><div class="fincell"><a href="../groups/x143e0b8c0c.html">6-senSE</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/x73a0e60a90.html">洛陽</a><br><span class="aff">（立命館大 Clef）</span></div></div>
-<h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">ゲスト</p><div class="fingrid" style="--cols:2"><div class="fincell"><a href="../groups/x143e0b8c0c.html">6-senSE</a><br><span class="aff">（大阪大 Inspiritual Voices）</span></div><div class="fincell"><a href="../groups/x73a0e60a90.html">洛陽</a><br><span class="aff">（立命館大 Clef）</span></div></div></section>
+<section class="ed"><h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第20回（次世代ステージ）</h3>
 <p class="kv"></p>
-<p class="kv">次世代ステージ</p><div class="fingrid" style="--cols:2"><div class="fincell"><a href="../groups/xfb33a4baf1.html">Soleil</a><br><span class="aff">（開星中学高等学校）</span></div><div class="fincell"><a href="../groups/xde5097d8f0.html">お子様ランチ#</a><br><span class="aff">（高田商業高等学校）</span></div></div>
-<h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">次世代ステージ</p><div class="fingrid" style="--cols:2"><div class="fincell"><a href="../groups/xfb33a4baf1.html">Soleil</a><br><span class="aff">（開星中学高等学校）</span></div><div class="fincell"><a href="../groups/xde5097d8f0.html">お子様ランチ#</a><br><span class="aff">（高田商業高等学校）</span></div></div></section>
+<section class="ed"><h2>KAJa! <a href="../kaja.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第20回（プロバンド）</h3>
 <p class="kv"></p>
-<p class="kv">プロバンド</p><div class="fingrid" style="--cols:3"><div class="fincell"><a href="../groups/x15e6f3b4eb.html">Permanent Fish</a></div><div class="fincell"><a href="../groups/xfb9e3eb17c.html">Chicken Garlic Steak</a></div><div class="fincell"><a href="../groups/x34f5b3b39f.html">INSPi</a></div></div>
+<p class="tblabel">プロバンド</p><div class="fingrid" style="--cols:3"><div class="fincell"><a href="../groups/x15e6f3b4eb.html">Permanent Fish</a></div><div class="fincell"><a href="../groups/xfb9e3eb17c.html">Chicken Garlic Steak</a></div><div class="fincell"><a href="../groups/x34f5b3b39f.html">INSPi</a></div></div></section>
 </main><footer><p><a href="../about.html">このサイトについて</a> ／ <a href="../privacy.html">プライバシーポリシー</a> ／ <a href="../contact.html">お問い合わせ</a></p></footer></body></html>

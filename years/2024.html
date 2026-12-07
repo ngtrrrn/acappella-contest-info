@@ -42,6 +42,14 @@ img{max-width:100%;height:auto}
 details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px}
 summary{cursor:pointer;font-size:14px;color:#7a1f1f;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
+.ed{background:#fff;border:1px solid #e0cdcd;border-radius:10px;padding:14px 16px;margin:20px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.ed>h2,.ed>h3{margin:-14px -16px 12px;padding:9px 14px;background:#7a1f1f;color:#fff;border-radius:9px 9px 0 0;font-size:17px;border-left:none}
+.ed>h2 a{color:#ffd9d9}
+.ed>h3{font-size:16px}
+.ed h3:not(:first-child){color:#7a1f1f}
+.tblabel{font-size:13px;font-weight:bold;color:#7a1f1f;border-bottom:2px solid #ecdcdc;padding-bottom:3px;margin:14px 0 6px}
+.ed .tblabel:first-of-type{margin-top:2px}
+.ed details{background:#fdfafa}
 @media (max-width:1000px){
 .fingrid{grid-template-columns:repeat(3,1fr)}
 }
@@ -53,6 +61,8 @@ header h1{font-size:18px}
 header p{font-size:12px;margin-top:4px}
 main{padding:12px 8px}
 h2{font-size:16px;margin-top:24px}
+.ed{padding:10px;border-radius:8px;margin:14px 0}
+.ed>h2,.ed>h3{margin:-10px -10px 10px;padding:8px 10px;font-size:15px;border-radius:7px 7px 0 0}
 table{font-size:12px}
 th,td{padding:3px 5px}
 footer{padding:12px 8px}
@@ -61,28 +71,28 @@ footer{padding:12px 8px}
 <header><h1>2024年度 アカペラ大会結果まとめ</h1>
 <p><a href="../index.html" style="color:#fff">← 全体トップへ戻る</a></p></header>
 <main>
-<h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
+<section class="ed"><h2>A cappella Spirits <a href="../acaspi.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第13回 全国決勝大会</h3>
 <p class="kv">2025年2月21日 川崎CLUB CITTA&#x27;</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/shukusai.html">祝祭</a></span></p>
-<p class="kv">出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/katamari.html">塊</a><br><span class="aff">（小樽商科大 AIRS）</span></div><div class="fincell"><a href="../groups/mirano-fu-kojima.html">ミラノ風コジマ</a><br><span class="aff">（東北大 del mundo）</span></div><div class="fincell"><a href="../groups/donrakuneko.html">呑楽猫</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/trippin.html">Trippin</a></div><div class="fincell"><a href="../groups/kei.html">黥</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div><div class="fincell"><a href="../groups/mikeneko.html">みけねこ</a></div><div class="fincell"><a href="../groups/buzzer.html">BUZZER</a><br><span class="aff">（社会人（福岡））</span></div><div class="fincell"><a href="../groups/shinamon.html">しなもん</a></div><div class="fincell"><a href="../groups/shigoro.html">四五六</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/grrreat-max.html">GRRREATマックスなオレたち</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/freak-the-freak-out.html">Freak the Freak out</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/mukashi-oboyu.html">昔覚ゆ</a><br><span class="aff">（社会人 Stove Lounge）</span></div><div class="fincell"><a href="../groups/otenki-melancholy.html">お天気メランコリー</a><br><span class="aff">（北海道大 NoSeRA）</span></div><div class="fincell"><a href="../groups/monomalt.html">モノモルト</a><br><span class="aff">（東京大 LaVoce）</span></div><div class="fincell"><a href="../groups/shukusai.html">祝祭</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/kimagure-ni-zeitaku.html">気まぐれに贅沢</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/wits.html">Wits</a><br><span class="aff">（東洋大 hum）</span></div></div>
-<h2>ハルモネア <a href="../harmonaire.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/katamari.html">塊</a><br><span class="aff">（小樽商科大 AIRS）</span></div><div class="fincell"><a href="../groups/mirano-fu-kojima.html">ミラノ風コジマ</a><br><span class="aff">（東北大 del mundo）</span></div><div class="fincell"><a href="../groups/donrakuneko.html">呑楽猫</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/trippin.html">Trippin</a></div><div class="fincell"><a href="../groups/kei.html">黥</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div><div class="fincell"><a href="../groups/mikeneko.html">みけねこ</a></div><div class="fincell"><a href="../groups/buzzer.html">BUZZER</a><br><span class="aff">（社会人（福岡））</span></div><div class="fincell"><a href="../groups/shinamon.html">しなもん</a></div><div class="fincell"><a href="../groups/shigoro.html">四五六</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/grrreat-max.html">GRRREATマックスなオレたち</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/freak-the-freak-out.html">Freak the Freak out</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/mukashi-oboyu.html">昔覚ゆ</a><br><span class="aff">（社会人 Stove Lounge）</span></div><div class="fincell"><a href="../groups/otenki-melancholy.html">お天気メランコリー</a><br><span class="aff">（北海道大 NoSeRA）</span></div><div class="fincell"><a href="../groups/monomalt.html">モノモルト</a><br><span class="aff">（東京大 LaVoce）</span></div><div class="fincell"><a href="../groups/shukusai.html">祝祭</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/kimagure-ni-zeitaku.html">気まぐれに贅沢</a><br><span class="aff">（インカレ）</span></div><div class="fincell"><a href="../groups/wits.html">Wits</a><br><span class="aff">（東洋大 hum）</span></div></div></section>
+<section class="ed"><h2>ハルモネア <a href="../harmonaire.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第2回</h3>
 <p class="kv">決勝：2025-02-02 TFTホール1000</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/x7e9eb47958.html">うたごえぽろぽろ</a></span></p>
-<p class="kv">決勝出場組</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x7e9eb47958.html">うたごえぽろぽろ</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x17b6f479d6.html">茜さす君</a><br><span class="aff">（広島大 Plaza de España）</span></div><div class="fincell"><a href="../groups/seishun-bitansan.html">青春微炭酸</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/x6f0238cf36.html">Clown Crown</a><br><span class="aff">（無所属）</span></div><div class="fincell"><a href="../groups/x48eadfa3d5.html">海のしらべ</a><br><span class="aff">（関西学院大 Crescent Party）</span></div><div class="fincell"><a href="../groups/squad-beat.html">Squad Beat</a><br><span class="aff">（社会人 SQUARE（岡山））</span></div></div>
-<h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">決勝出場組</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x7e9eb47958.html">うたごえぽろぽろ</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x17b6f479d6.html">茜さす君</a><br><span class="aff">（広島大 Plaza de España）</span></div><div class="fincell"><a href="../groups/seishun-bitansan.html">青春微炭酸</a><br><span class="aff">（大阪大 inspiritual voices）</span></div><div class="fincell"><a href="../groups/x6f0238cf36.html">Clown Crown</a><br><span class="aff">（無所属）</span></div><div class="fincell"><a href="../groups/x48eadfa3d5.html">海のしらべ</a><br><span class="aff">（関西学院大 Crescent Party）</span></div><div class="fincell"><a href="../groups/squad-beat.html">Squad Beat</a><br><span class="aff">（社会人 SQUARE（岡山））</span></div></div></section>
+<section class="ed"><h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第25回（JAM2024）</h3>
 <p class="kv">2024-12-07 池袋西口公園野外劇場グローバルリングシアター</p>
 <p class="kv">Best Of JAM：<span class="winner"><a href="../groups/yunagi.html">夕凪</a></span></p>
-<p class="kv">本選出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x792dabfa1c.html">Jawcal7</a><br><span class="aff">（京都アカペラサークル CrazyClef）</span></div><div class="fincell"><a href="../groups/x6d8ce45fe9.html">GOBUSATA</a></div><div class="fincell"><a href="../groups/maru.html">●</a><br><span class="aff">（無所属（社会人））</span></div><div class="fincell"><a href="../groups/x86a48b5be5.html">WeMiiiii</a><br><span class="aff">（獨協大 OLFM）</span></div><div class="fincell"><a href="../groups/x7a1b2ac6e1.html">Stunner</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div><div class="fincell"><a href="../groups/yunagi.html">夕凪</a><br><span class="aff">（早稲田大 Choco Crunch）</span></div><div class="fincell"><a href="../groups/donrakuneko.html">呑楽猫</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xcf276c2b2e.html">アルミ漢</a></div><div class="fincell"><a href="../groups/x7e9eb47958.html">うたごえぽろぽろ</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x85d75e1863.html">空模様</a><br><span class="aff">（京都アカペラサークル CrazyClef）</span></div><div class="fincell"><a href="../groups/xe8438aa6d9.html">蒼天のソレイユ</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div></div>
-<h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">本選出場グループ</p><div class="fingrid" style="--cols:6"><div class="fincell"><a href="../groups/x792dabfa1c.html">Jawcal7</a><br><span class="aff">（京都アカペラサークル CrazyClef）</span></div><div class="fincell"><a href="../groups/x6d8ce45fe9.html">GOBUSATA</a></div><div class="fincell"><a href="../groups/maru.html">●</a><br><span class="aff">（無所属（社会人））</span></div><div class="fincell"><a href="../groups/x86a48b5be5.html">WeMiiiii</a><br><span class="aff">（獨協大 OLFM）</span></div><div class="fincell"><a href="../groups/x7a1b2ac6e1.html">Stunner</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div><div class="fincell"><a href="../groups/yunagi.html">夕凪</a><br><span class="aff">（早稲田大 Choco Crunch）</span></div><div class="fincell"><a href="../groups/donrakuneko.html">呑楽猫</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/xcf276c2b2e.html">アルミ漢</a></div><div class="fincell"><a href="../groups/x7e9eb47958.html">うたごえぽろぽろ</a><br><span class="aff">（早稲田大 SCS）</span></div><div class="fincell"><a href="../groups/x85d75e1863.html">空模様</a><br><span class="aff">（京都アカペラサークル CrazyClef）</span></div><div class="fincell"><a href="../groups/xe8438aa6d9.html">蒼天のソレイユ</a><br><span class="aff">（神戸大 GhannaGhanna）</span></div></div></section>
+<section class="ed"><h2>JAM <a href="../jam.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第25回（JAM2024・ゲスト）</h3>
 <p class="kv">2024-12-07 池袋西口公園野外劇場グローバルリングシアター</p>
-<p class="kv">ゲスト出演</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/the-boogie-city.html">The Boogie City</a><br><span class="aff">（早稲田大 SCS）</span></div></div>
-<h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
+<p class="tblabel">ゲスト出演</p><div class="fingrid" style="--cols:1"><div class="fincell"><a href="../groups/the-boogie-city.html">The Boogie City</a><br><span class="aff">（早稲田大 SCS）</span></div></div></section>
+<section class="ed"><h2>ハモネプ <a href="../hamonepu.html" style="font-size:13px">大会ページへ</a></h2>
 <h3>第29回（ハモネプハイスクール）</h3>
 <p class="kv">放送日：2024-07-21</p>
 <p class="kv">優勝：<span class="winner"><a href="../groups/x53123824c7.html">矢板東高校 かじみ屋</a></span></p>
-<p class="kv">決勝ステージ進出組</p><div class="fingrid" style="--cols:4"><div class="fincell"><a href="../groups/x53123824c7.html">矢板東高校 かじみ屋</a></div><div class="fincell"><a href="../groups/xb588c0d1fa.html">開星高校 紆余曲折</a></div><div class="fincell"><a href="../groups/xfa09b1727a.html">千種高校</a></div><div class="fincell"><a href="../groups/x2e69c9b7db.html">一宮高校</a></div></div>
+<p class="tblabel">決勝ステージ進出組</p><div class="fingrid" style="--cols:4"><div class="fincell"><a href="../groups/x53123824c7.html">矢板東高校 かじみ屋</a></div><div class="fincell"><a href="../groups/xb588c0d1fa.html">開星高校 紆余曲折</a></div><div class="fincell"><a href="../groups/xfa09b1727a.html">千種高校</a></div><div class="fincell"><a href="../groups/x2e69c9b7db.html">一宮高校</a></div></div></section>
 </main><footer><p><a href="../about.html">このサイトについて</a> ／ <a href="../privacy.html">プライバシーポリシー</a> ／ <a href="../contact.html">お問い合わせ</a></p></footer></body></html>

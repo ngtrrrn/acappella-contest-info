@@ -39,7 +39,7 @@ details{margin:8px 0;background:#fff;border:1px solid #ddd;border-radius:6px;pad
 summary{cursor:pointer;font-size:14px;color:#1f5c2e;font-weight:bold;padding:4px 0}
 .chips{font-size:13px;line-height:2}
 .ed{background:#fff;border:1px solid #cfe3d4;border-radius:10px;padding:14px 16px;margin:20px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.ed>h2,.ed>h3{margin:-14px -16px 12px;padding:9px 14px;background:#1f5c2e;color:#fff;border-radius:9px 9px 0 0;font-size:17px;border-left:none}
+.ed>h2:first-child,.ed>h3:first-child{margin:-14px -16px 12px;padding:9px 14px;background:#1f5c2e;color:#fff;border-radius:9px 9px 0 0;font-size:17px;border-left:none}
 .ed>h2 a{color:#d9f2dd}
 .ed>h3{font-size:16px}
 .ed h3:not(:first-child){color:#1f5c2e}
@@ -58,7 +58,7 @@ header p{font-size:12px;margin-top:4px}
 main{padding:12px 8px}
 h2{font-size:16px;margin-top:24px}
 .ed{padding:10px;border-radius:8px;margin:14px 0}
-.ed>h2,.ed>h3{margin:-10px -10px 10px;padding:8px 10px;font-size:15px;border-radius:7px 7px 0 0}
+.ed>h2:first-child,.ed>h3:first-child{margin:-10px -10px 10px;padding:8px 10px;font-size:15px;border-radius:7px 7px 0 0}
 table{font-size:12px}
 th,td{padding:3px 5px}
 footer{padding:12px 8px}

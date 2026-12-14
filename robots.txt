@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://acappella-contest-info.jp/sitemap.xml

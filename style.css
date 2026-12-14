@@ -33,6 +33,7 @@ img{max-width:100%;height:auto}
 .shfb{background:#1877f2}
 .shline{background:#06c755}
 .shhb{background:#00a4de}
+.shcopy{background:#5a6b5e;border:none;cursor:pointer;font-family:inherit}
 .shbtn:hover{opacity:.85}
 .ybtn{display:block;background:#1f5c2e;color:#fff;text-decoration:none;font-size:16px;font-weight:bold;padding:14px 10px;border-radius:10px;text-align:center;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
 .ybtn:hover{background:#2a7440;transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22)}

@@ -22,6 +22,10 @@ img{max-width:100%;height:auto}
 .bigbtn small{display:block;font-size:13px;font-weight:normal;opacity:.9;margin-top:6px}
 .bigbtn:hover{background:#2a7440;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .ygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px 8px;margin:12px 0}
+.randwrap{text-align:center;margin:22px 0 6px}
+.randbtn{display:inline-block;background:#1f5c2e;color:#fff;border:none;border-radius:10px;padding:14px 30px;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s,background .15s}
+.randbtn:hover{background:#2a7440;transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22)}
+.randnote{color:#5a6b5e;font-size:.85rem;margin:8px 0 0}
 .ybtn{display:block;background:#1f5c2e;color:#fff;text-decoration:none;font-size:16px;font-weight:bold;padding:14px 10px;border-radius:10px;text-align:center;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
 .ybtn:hover{background:#2a7440;transform:translateY(-2px);box-shadow:0 6px 14px rgba(0,0,0,.22)}
 .bbimg{position:absolute;right:10px;top:50%;transform:translateY(-50%);height:132%;max-width:46%;object-fit:contain;opacity:.16;pointer-events:none;z-index:0;transition:opacity .25s ease,transform .25s ease}

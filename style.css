@@ -36,6 +36,7 @@ img{max-width:100%;height:auto}
 .scroll{overflow-x:auto}
 .scroll table{min-width:2861px}
 .matrix{table-layout:fixed}
+.sticky1 th:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 #ddd}
 .winth{background:#fff0a8}
 .share{margin:14px 0 4px}
 .share-t{font-size:.85rem;color:#5a6b5e;margin:0 0 8px}

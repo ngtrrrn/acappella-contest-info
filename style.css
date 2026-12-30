@@ -38,9 +38,10 @@ img{max-width:100%;height:auto}
 .bigbtn:hover{background:#2a7440;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .cath{font-size:16px;font-weight:bold;color:#1f5c2e;margin:24px 0 2px;padding-bottom:4px;border-bottom:2px solid #dcefe2}
 .catnote{font-size:12.5px;color:#5a6b5e;margin:4px 0 0}
-.bigbtn.disabled{background:#a7aea8;cursor:default}
-.bigbtn.disabled:hover{background:#a7aea8;transform:none;box-shadow:none}
-.bigbtn.disabled .bbimg{filter:grayscale(1)}
+.bigbtn.disabled{background:#8e948e;cursor:default}
+.bigbtn.disabled:hover{background:#8e948e;transform:none;box-shadow:none}
+.bigbtn.disabled .bbimg{filter:grayscale(1);opacity:.07}
+.bigbtn.disabled .btx{opacity:.72}
 .ygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px 8px;margin:12px 0}
 .randwrap{text-align:center;margin:22px 0 6px}
 .randbtn{display:inline-block;background:#1f5c2e;color:#fff;border:none;border-radius:10px;padding:14px 30px;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s,background .15s}

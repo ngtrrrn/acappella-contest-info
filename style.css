@@ -25,6 +25,7 @@ a{color:#1f5c2e}
 .ukind.k-del{background:#a33333}
 .ukind.k-hold{background:#2f5f9e}
 .oflinks{margin:10px 0;padding:8px 12px;background:#e9f3ec;border-radius:8px;font-size:13.5px}
+.ulinks{font-size:12.5px;white-space:nowrap}
 .topnotice{background:#fff;border:2px solid #1f5c2e;border-radius:10px;padding:12px 16px;margin:16px 0}
 .topnotice h2{border-left:none;padding-left:0;margin:0 0 8px;font-size:16px;color:#1f5c2e}
 .topnotice p{font-size:13px;line-height:1.8;margin:6px 0}

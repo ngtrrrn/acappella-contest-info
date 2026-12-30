@@ -20,7 +20,7 @@ a{color:#1f5c2e}
 .note{font-size:12px;color:#666}
 .utable td.udate{white-space:nowrap;font-weight:bold;background:#fafdfa}
 .utable td.utag{white-space:nowrap}
-.ukind{display:inline-block;padding:0 7px;border-radius:9px;font-size:12px;font-weight:bold;color:#fff;background:#2a7440;margin-right:4px}
+.ukind{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;line-height:1.5;font-weight:bold;color:#fff;background:#2a7440;margin-right:6px;white-space:nowrap;vertical-align:middle}
 .ukind.k-chg{background:#b26a00}
 .ukind.k-del{background:#a33333}
 .topnotice{background:#fff;border:2px solid #1f5c2e;border-radius:10px;padding:12px 16px;margin:16px 0}

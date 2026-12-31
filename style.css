@@ -113,5 +113,10 @@ table{font-size:12px}
 th,td{padding:3px 5px}
 .awdt th{white-space:normal}
 .awdt th,.awdt td{overflow-wrap:anywhere}
+.utable td.udate{white-space:normal;width:4.8em}
+.utable td.utag{white-space:normal;width:5.4em}
+.utable td:last-child{overflow-wrap:anywhere}
+.utable .ulinks{display:block;white-space:normal;margin-top:2px}
+.utable .ukind{font-size:11px;padding:1px 7px}
 footer{padding:12px 8px}
 }
